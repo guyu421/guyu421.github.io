@@ -35,7 +35,7 @@ const homePath = getRelativeLocaleUrl(locale, "");
   >
     <section id="hero" class="border-border border-b pt-8 pb-6">
       <h1 class="my-4 inline-block text-4xl font-bold sm:my-8 sm:text-5xl">
-        你好，欢迎来到我的博客
+        GuYu's Blog
       </h1>{" "}
       <a
         target="_blank"
@@ -51,20 +51,6 @@ const homePath = getRelativeLocaleUrl(locale, "");
         />
         <span class="sr-only">RSS 订阅</span>
       </a>
-
-      <p>
-        这里是 <strong>guyu421</strong> 的个人空间，用于记录技术笔记、工程实践、工具折腾与日常思考。
-      </p>
-      <p class="mt-2">
-        你可以浏览下方的最新文章，或者前往{" "}
-        <LinkButton
-          class="hover:text-accent underline decoration-dashed underline-offset-4"
-          href={getRelativeLocaleUrl(locale, "about")}
-        >
-          关于页面
-        </LinkButton>{" "}
-        了解更多信息。
-      </p>
       {
         socials.length > 0 && (
           <div class="mt-4 flex max-sm:flex-col sm:items-center">
