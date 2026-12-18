@@ -4,7 +4,7 @@ export default defineAstroPaperConfig({
   site: {
     url: "https://guyu421.github.io/",
     title: "雨歇谷翌的博客",
-    description: "记录技术探索、工程实践与日常思考的个人博客。",
+    description: "记录日常思考的个人博客。",
     author: "guyu421",
     profile: "https://github.com/guyu421",
     ogImage: "default-og.jpg",
