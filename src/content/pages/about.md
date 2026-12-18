@@ -3,7 +3,7 @@ title: "关于"
 description: "关于 guyu421。"
 ---
 
-你好！欢迎来到 GuYu's Blog（guyu421.github.io）。
+你好！欢迎来到雨歇谷翌的博客（guyu421.github.io）。
 
 ## 联系我
 
