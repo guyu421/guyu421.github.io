@@ -10,8 +10,8 @@
 
 .mj-hand-scroll {
     overflow-x: auto;
-    overflow-y: hidden;
-    padding-bottom: 2px;
+    overflow-y: visible;
+    padding: 2px 0;
     -webkit-overflow-scrolling: touch;
 }
 
@@ -98,11 +98,11 @@
 }
 
 .mj-tile.mj-rotated .mj-layer {
-    width: var(--mj-w);
-    height: var(--mj-h);
+    inset: auto;
     top: 50%;
     left: 50%;
-    inset: auto;
+    width: var(--mj-w);
+    height: var(--mj-h);
     transform: translate(-50%, -50%) rotate(-90deg);
 }
 
