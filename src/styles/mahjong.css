@@ -29,7 +29,7 @@
     align-items: flex-end;
     flex-wrap: nowrap;
     vertical-align: middle;
-    gap: 1.5px;
+    gap: 0;
     line-height: 0;
     user-select: none;
 }
