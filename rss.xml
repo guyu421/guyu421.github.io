@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="UTF-8"?><rss version="2.0" xmlns:content="http://purl.org/rss/1.0/modules/content/"><channel><title>雨歇谷翌的博客</title><description>记录日常思考的个人博客。</description><link>https://guyu421.github.io/</link><language>zh_CN</language><item><title>P1001 A+B Problem 题解</title><link>https://guyu421.github.io/posts/p1001-a-plus-b-problem/</link><guid isPermaLink="true">https://guyu421.github.io/posts/p1001-a-plus-b-problem/</guid><pubDate>Sat, 19 Dec 2026 00:00:00 GMT</pubDate><content:encoded>&lt;h2&gt;题目描述&lt;/h2&gt;
+&lt;p&gt;输入两个整数 $a,b$，输出它们的和。&lt;/p&gt;
+&lt;h2&gt;数据范围&lt;/h2&gt;
+&lt;p&gt;$$
+|a|,|b|\leq 10^9
+$$&lt;/p&gt;
+&lt;h2&gt;样例&lt;/h2&gt;
+&lt;p&gt;输入：&lt;/p&gt;
+&lt;pre&gt;&lt;code&gt;20 30
+&lt;/code&gt;&lt;/pre&gt;
+&lt;p&gt;输出：&lt;/p&gt;
+&lt;pre&gt;&lt;code&gt;50
+&lt;/code&gt;&lt;/pre&gt;
+&lt;h2&gt;算法思路&lt;/h2&gt;
+&lt;p&gt;直接计算：&lt;/p&gt;
+&lt;p&gt;$$
+ans=a+b
+$$&lt;/p&gt;
+&lt;h2&gt;复杂度&lt;/h2&gt;
+&lt;ul&gt;
+&lt;li&gt;时间复杂度：$O(1)$&lt;/li&gt;
+&lt;li&gt;空间复杂度：$O(1)$&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h2&gt;C++ 代码&lt;/h2&gt;
+&lt;pre&gt;&lt;code&gt;#include &amp;lt;iostream&amp;gt;
+
+using namespace std;
+
+int main() {
+    int a,b;
+    cin &amp;gt;&amp;gt; a &amp;gt;&amp;gt; b;
+    cout &amp;lt;&amp;lt; a+b;
+    return 0;
+}
+&lt;/code&gt;&lt;/pre&gt;
+&lt;h2&gt;数据类型&lt;/h2&gt;
+&lt;p&gt;$$
+|a+b|\leq 2\times 10^9&amp;lt;2^{31}-1
+$$&lt;/p&gt;
+&lt;p&gt;使用 &lt;code&gt;int&lt;/code&gt; 即可。&lt;/p&gt;
+</content:encoded></item></channel></rss>
