@@ -35,6 +35,10 @@ export const siteConfig: SiteConfig = {
 export const navBarConfig: NavBarConfig = {
 	links: [
 		LinkPreset.Home,
+		{
+			name: "立直麻将",
+			url: "/riichi/",
+		},
 		LinkPreset.Archive,
 		LinkPreset.About,
 		{

@@ -1,0 +1,124 @@
+/* Riichi Mahjong Tile Renderer (FluffyStuff/riichi-mahjong-tiles SVG) */
+
+.mj-hand-block {
+    margin: 1.15rem 0;
+    padding: 0.85rem 1rem;
+    border-radius: 0.75rem;
+    background: var(--btn-regular-bg);
+    border: 1px solid var(--line-divider);
+}
+
+.mj-hand-scroll {
+    overflow-x: auto;
+    overflow-y: hidden;
+    padding-bottom: 2px;
+    -webkit-overflow-scrolling: touch;
+}
+
+.mj-caption {
+    margin-top: 0.5rem;
+    font-size: 0.85rem;
+    line-height: 1.4;
+    opacity: 0.78;
+}
+
+.mj-hand {
+    --mj-w: 30px;
+    --mj-h: 40px;
+    display: inline-flex;
+    align-items: flex-end;
+    flex-wrap: nowrap;
+    vertical-align: middle;
+    gap: 1.5px;
+    line-height: 0;
+    user-select: none;
+}
+
+.mj-hand.mj-size-sm {
+    --mj-w: 24px;
+    --mj-h: 32px;
+    margin: 0 2px;
+    vertical-align: -0.35em;
+}
+
+.mj-hand.mj-size-md {
+    --mj-w: 34px;
+    --mj-h: 45.333px;
+}
+
+.mj-hand.mj-size-lg {
+    --mj-w: 42px;
+    --mj-h: 56px;
+}
+
+@media (max-width: 640px) {
+    .mj-hand-block {
+        padding: 0.7rem 0.75rem;
+    }
+    .mj-hand.mj-size-sm {
+        --mj-w: 21px;
+        --mj-h: 28px;
+    }
+    .mj-hand.mj-size-md {
+        --mj-w: 26px;
+        --mj-h: 34.666px;
+    }
+    .mj-hand.mj-size-lg {
+        --mj-w: 32px;
+        --mj-h: 42.666px;
+    }
+}
+
+.mj-tile {
+    position: relative;
+    display: inline-block;
+    flex: 0 0 auto;
+    width: var(--mj-w);
+    height: var(--mj-h);
+    filter: drop-shadow(0 1px 1.5px rgba(0, 0, 0, 0.22));
+}
+
+.mj-layer {
+    position: absolute;
+    inset: 0;
+    background-repeat: no-repeat;
+    background-position: center;
+    background-size: contain;
+    pointer-events: none;
+}
+
+.mj-layer.mj-face {
+    inset: 6% 7% 9% 7%;
+}
+
+/* Sideways tile (chi / pon / kan / riichi) */
+.mj-tile.mj-rotated {
+    width: var(--mj-h);
+    height: var(--mj-w);
+}
+
+.mj-tile.mj-rotated .mj-layer {
+    width: var(--mj-w);
+    height: var(--mj-h);
+    top: 50%;
+    left: 50%;
+    inset: auto;
+    transform: translate(-50%, -50%) rotate(-90deg);
+}
+
+.mj-tile.mj-rotated .mj-layer.mj-face {
+    width: calc(var(--mj-w) * 0.86);
+    height: calc(var(--mj-h) * 0.85);
+}
+
+.mj-gap {
+    display: inline-block;
+    flex: 0 0 auto;
+    width: calc(var(--mj-w) * 0.35);
+}
+
+.mj-sep {
+    display: inline-block;
+    flex: 0 0 auto;
+    width: calc(var(--mj-w) * 0.6);
+}
