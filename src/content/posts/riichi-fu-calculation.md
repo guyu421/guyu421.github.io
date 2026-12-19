@@ -10,29 +10,59 @@ draft: false
 
 ## 1. 固定符数
 
-| 和牌类型 | 牌型 | 符数 |
-| --- | --- | ---: |
-| 平和自摸 | :mj[234m456p678s23s88p 4s] | 20 |
-| 七对子 | :mj[11m33m77p99p22s66s5z 5z] | 25 |
-| 副露平和型 | :mj[45m234s789s88p 4'56p 6m] | 30 |
+| 和牌类型 | 符数 |
+| --- | ---: |
+| 平和自摸 | 20 |
+| 七对子 | 25 |
+| 副露平和型 | 30 |
 
 ## 2. 基础符
 
-| 和牌方式 | 牌型 | 基础符 |
-| --- | --- | ---: |
-| 门清荣和 | :mj[12m456p567s888s22p 3m] | 30 |
-| 副露荣和 | :mj[45m234s789s88p 4'56p 6m] | 20 |
-| 自摸 | :mj[234m46p999s11z 7'77z 5p] | 22 |
+| 和牌方式 | 基础符 |
+| --- | ---: |
+| 门清荣和 | 30 |
+| 副露荣和 | 20 |
+| 自摸 | 22 |
 
 ## 3. 面子符
 
-| 面子 | 中张牌 | 幺九牌 |
-| --- | --- | --- |
-| 顺子 | :mj[234m] 0 | :mj[123m] 0 |
-| 明刻 | :mj[4'44m] 2 | :mj[1'11m] 4 |
-| 暗刻 | :mj[555p] 4 | :mj[999p] 8 |
-| 明杠 | :mj[6'666s] 8 | :mj[1'111z] 16 |
-| 暗杠 | :mj[b55sb] 16 | :mj[b11zb] 32 |
+<table>
+  <thead>
+    <tr>
+      <th>面子</th>
+      <th>中张牌</th>
+      <th>幺九牌</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>顺子</td>
+      <td colspan="2" style="text-align: center;">
+        <span class="mj-hand mj-size-sm"><span class="mj-tile" role="img" aria-label="二万" title="二万"><span class="mj-layer mj-base" style="background-image: url('/tiles/riichi/Front.svg')"></span><span class="mj-layer mj-face" style="background-image: url('/tiles/riichi/Man2.svg')"></span></span><span class="mj-tile" role="img" aria-label="三万" title="三万"><span class="mj-layer mj-base" style="background-image: url('/tiles/riichi/Front.svg')"></span><span class="mj-layer mj-face" style="background-image: url('/tiles/riichi/Man3.svg')"></span></span><span class="mj-tile" role="img" aria-label="四万" title="四万"><span class="mj-layer mj-base" style="background-image: url('/tiles/riichi/Front.svg')"></span><span class="mj-layer mj-face" style="background-image: url('/tiles/riichi/Man4.svg')"></span></span></span> 0
+      </td>
+    </tr>
+    <tr>
+      <td>明刻</td>
+      <td><span class="mj-hand mj-size-sm"><span class="mj-tile mj-rotated" role="img" aria-label="四万" title="四万"><span class="mj-layer mj-base" style="background-image: url('/tiles/riichi/Front.svg')"></span><span class="mj-layer mj-face" style="background-image: url('/tiles/riichi/Man4.svg')"></span></span><span class="mj-tile" role="img" aria-label="四万" title="四万"><span class="mj-layer mj-base" style="background-image: url('/tiles/riichi/Front.svg')"></span><span class="mj-layer mj-face" style="background-image: url('/tiles/riichi/Man4.svg')"></span></span><span class="mj-tile" role="img" aria-label="四万" title="四万"><span class="mj-layer mj-base" style="background-image: url('/tiles/riichi/Front.svg')"></span><span class="mj-layer mj-face" style="background-image: url('/tiles/riichi/Man4.svg')"></span></span></span> 2</td>
+      <td><span class="mj-hand mj-size-sm"><span class="mj-tile mj-rotated" role="img" aria-label="一万" title="一万"><span class="mj-layer mj-base" style="background-image: url('/tiles/riichi/Front.svg')"></span><span class="mj-layer mj-face" style="background-image: url('/tiles/riichi/Man1.svg')"></span></span><span class="mj-tile" role="img" aria-label="一万" title="一万"><span class="mj-layer mj-base" style="background-image: url('/tiles/riichi/Front.svg')"></span><span class="mj-layer mj-face" style="background-image: url('/tiles/riichi/Man1.svg')"></span></span><span class="mj-tile" role="img" aria-label="一万" title="一万"><span class="mj-layer mj-base" style="background-image: url('/tiles/riichi/Front.svg')"></span><span class="mj-layer mj-face" style="background-image: url('/tiles/riichi/Man1.svg')"></span></span></span> 4</td>
+    </tr>
+    <tr>
+      <td>暗刻</td>
+      <td><span class="mj-hand mj-size-sm"><span class="mj-tile" role="img" aria-label="五筒" title="五筒"><span class="mj-layer mj-base" style="background-image: url('/tiles/riichi/Front.svg')"></span><span class="mj-layer mj-face" style="background-image: url('/tiles/riichi/Pin5.svg')"></span></span><span class="mj-tile" role="img" aria-label="五筒" title="五筒"><span class="mj-layer mj-base" style="background-image: url('/tiles/riichi/Front.svg')"></span><span class="mj-layer mj-face" style="background-image: url('/tiles/riichi/Pin5.svg')"></span></span><span class="mj-tile" role="img" aria-label="五筒" title="五筒"><span class="mj-layer mj-base" style="background-image: url('/tiles/riichi/Front.svg')"></span><span class="mj-layer mj-face" style="background-image: url('/tiles/riichi/Pin5.svg')"></span></span></span> 4</td>
+      <td><span class="mj-hand mj-size-sm"><span class="mj-tile" role="img" aria-label="九筒" title="九筒"><span class="mj-layer mj-base" style="background-image: url('/tiles/riichi/Front.svg')"></span><span class="mj-layer mj-face" style="background-image: url('/tiles/riichi/Pin9.svg')"></span></span><span class="mj-tile" role="img" aria-label="九筒" title="九筒"><span class="mj-layer mj-base" style="background-image: url('/tiles/riichi/Front.svg')"></span><span class="mj-layer mj-face" style="background-image: url('/tiles/riichi/Pin9.svg')"></span></span><span class="mj-tile" role="img" aria-label="九筒" title="九筒"><span class="mj-layer mj-base" style="background-image: url('/tiles/riichi/Front.svg')"></span><span class="mj-layer mj-face" style="background-image: url('/tiles/riichi/Pin9.svg')"></span></span></span> 8</td>
+    </tr>
+    <tr>
+      <td>明杠</td>
+      <td><span class="mj-hand mj-size-sm"><span class="mj-tile mj-rotated" role="img" aria-label="六索" title="六索"><span class="mj-layer mj-base" style="background-image: url('/tiles/riichi/Front.svg')"></span><span class="mj-layer mj-face" style="background-image: url('/tiles/riichi/Sou6.svg')"></span></span><span class="mj-tile" role="img" aria-label="六索" title="六索"><span class="mj-layer mj-base" style="background-image: url('/tiles/riichi/Front.svg')"></span><span class="mj-layer mj-face" style="background-image: url('/tiles/riichi/Sou6.svg')"></span></span><span class="mj-tile" role="img" aria-label="六索" title="六索"><span class="mj-layer mj-base" style="background-image: url('/tiles/riichi/Front.svg')"></span><span class="mj-layer mj-face" style="background-image: url('/tiles/riichi/Sou6.svg')"></span></span><span class="mj-tile" role="img" aria-label="六索" title="六索"><span class="mj-layer mj-base" style="background-image: url('/tiles/riichi/Front.svg')"></span><span class="mj-layer mj-face" style="background-image: url('/tiles/riichi/Sou6.svg')"></span></span></span> 8</td>
+      <td><span class="mj-hand mj-size-sm"><span class="mj-tile mj-rotated" role="img" aria-label="东" title="东"><span class="mj-layer mj-base" style="background-image: url('/tiles/riichi/Front.svg')"></span><span class="mj-layer mj-face" style="background-image: url('/tiles/riichi/Ton.svg')"></span></span><span class="mj-tile" role="img" aria-label="东" title="东"><span class="mj-layer mj-base" style="background-image: url('/tiles/riichi/Front.svg')"></span><span class="mj-layer mj-face" style="background-image: url('/tiles/riichi/Ton.svg')"></span></span><span class="mj-tile" role="img" aria-label="东" title="东"><span class="mj-layer mj-base" style="background-image: url('/tiles/riichi/Front.svg')"></span><span class="mj-layer mj-face" style="background-image: url('/tiles/riichi/Ton.svg')"></span></span><span class="mj-tile" role="img" aria-label="东" title="东"><span class="mj-layer mj-base" style="background-image: url('/tiles/riichi/Front.svg')"></span><span class="mj-layer mj-face" style="background-image: url('/tiles/riichi/Ton.svg')"></span></span></span> 16</td>
+    </tr>
+    <tr>
+      <td>暗杠</td>
+      <td><span class="mj-hand mj-size-sm"><span class="mj-tile mj-back" role="img" aria-label="牌背" title="牌背"><span class="mj-layer mj-base" style="background-image: url('/tiles/riichi/Back.svg')"></span></span><span class="mj-tile" role="img" aria-label="五索" title="五索"><span class="mj-layer mj-base" style="background-image: url('/tiles/riichi/Front.svg')"></span><span class="mj-layer mj-face" style="background-image: url('/tiles/riichi/Sou5.svg')"></span></span><span class="mj-tile" role="img" aria-label="五索" title="五索"><span class="mj-layer mj-base" style="background-image: url('/tiles/riichi/Front.svg')"></span><span class="mj-layer mj-face" style="background-image: url('/tiles/riichi/Sou5.svg')"></span></span><span class="mj-tile mj-back" role="img" aria-label="牌背" title="牌背"><span class="mj-layer mj-base" style="background-image: url('/tiles/riichi/Back.svg')"></span></span></span> 16</td>
+      <td><span class="mj-hand mj-size-sm"><span class="mj-tile mj-back" role="img" aria-label="牌背" title="牌背"><span class="mj-layer mj-base" style="background-image: url('/tiles/riichi/Back.svg')"></span></span><span class="mj-tile" role="img" aria-label="东" title="东"><span class="mj-layer mj-base" style="background-image: url('/tiles/riichi/Front.svg')"></span><span class="mj-layer mj-face" style="background-image: url('/tiles/riichi/Ton.svg')"></span></span><span class="mj-tile" role="img" aria-label="东" title="东"><span class="mj-layer mj-base" style="background-image: url('/tiles/riichi/Front.svg')"></span><span class="mj-layer mj-face" style="background-image: url('/tiles/riichi/Ton.svg')"></span></span><span class="mj-tile mj-back" role="img" aria-label="牌背" title="牌背"><span class="mj-layer mj-base" style="background-image: url('/tiles/riichi/Back.svg')"></span></span></span> 32</td>
+    </tr>
+  </tbody>
+</table>
 
 - 中张牌：2～8 的数牌。
 - 幺九牌：1、9 的数牌及所有字牌。
@@ -43,11 +73,11 @@ draft: false
 | 雀头 | 牌型 | 符数 |
 | --- | --- | ---: |
 | 数牌 | :mj[44m] | 0 |
-| 客风牌 | :mj[33z] | 0 |
+| 客风牌 | :mj[33z]（东场南家） | 0 |
 | 三元牌 | :mj[55z] | 2 |
-| 自风牌 | :mj[22z] | 2 |
-| 场风牌 | :mj[11z] | 2 |
-| 连风牌 | :mj[11z] | 4 |
+| 自风牌 | :mj[22z]（东场南家） | 2 |
+| 场风牌 | :mj[11z]（东场南家） | 2 |
+| 连风牌 | :mj[11z]（东场东家） | 4 |
 
 ## 5. 听牌符
 
