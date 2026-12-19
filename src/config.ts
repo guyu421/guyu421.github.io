@@ -39,6 +39,10 @@ export const navBarConfig: NavBarConfig = {
 			name: "立直麻将",
 			url: "/riichi/",
 		},
+		{
+			name: "算法",
+			url: "/algorithm/",
+		},
 		LinkPreset.Archive,
 		LinkPreset.About,
 		{
